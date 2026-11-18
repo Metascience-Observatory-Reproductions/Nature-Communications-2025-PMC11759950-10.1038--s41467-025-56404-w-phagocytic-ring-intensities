@@ -11,6 +11,10 @@
 
 Subhankar Kundu, Kaushik Pal, Arghajit Pyne, Xuefeng Wang. "Force-bearing phagocytic adhesion rings mediate the phagocytosis of surface-bound particles". *Nature Communications* 16, 984 (2025). DOI: [10.1038/s41467-025-56404-w](https://doi.org/10.1038/s41467-025-56404-w). Europe PMC: [PMC11759950](https://europepmc.org/article/PMC/PMC11759950).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Fig. 4 shows phagocytic adhesion rings (PARs) around surface-bound beads and *E. coli* in three kinds of macrophage. Panel (d) is a set of violin plots, one per cell type and particle. The caption reads: "Average fluorescence intensities of integrin tension signals in PARs in response to single surface-bound particles. Each point represents an individual PAR. Each experiment in (a, b, c) was repeated three times independently with similar results. Data in (d) are collected from three independent experiments. Source data are provided in the Source Data file."
@@ -203,7 +207,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "This research was supported by the National Institute of General Medical Sciences (R35GM128747) awarded to X.W."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
